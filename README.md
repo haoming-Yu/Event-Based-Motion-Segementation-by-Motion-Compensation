@@ -14,11 +14,17 @@
 ## Result
 All data collected below are collected using Prophesee EVK4 camera.
 1. a rotating fan with K set to 3, white events represent noise channel.
+
     <img src="./assets/fan.png" width="400">
+
 2. a moving arm in front of the EVK4 camera with K set to 3
+
     <img src="./assets/moving_arms.png" width="400">
+
 3. two waving hands in opposite direction with K set to 3
+
     <img src="./assets/waving_hands.png" width="400">'
+    
 
 ## Declaration
 The code borrows the idea from https://github.com/remindof/EV-MotionSeg. And the coding is completed with Claude Opus's help. And different from the https://github.com/theodorun/Implementation-Event-Based-Motion-Segmentation-by-Motion-Compensation implementation which use ROS to develop the algorithm for DVS data, which has much lower resolution than EVK4.
